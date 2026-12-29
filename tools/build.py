@@ -1,7 +1,8 @@
 """블로그 빌드.
 
 posts/<글>/index.md 를 같은 폴더의 index.html로 바꾸고(그림은 figs/ 파일을 그대로 참조),
-루트 index.html에 글 목록을 만든다. 목록은 폴더 이름 역순(최신이 위)이다.
+루트 index.html에 글 목록을 만든다. 목록은 폴더 이름 역순이다.
+글 폴더 이름은 날짜 8자리로 시작한다(예: posts/20261229-qwen35-0.8b-stage1). 그래서 최신 글이 위에 온다.
 
 사용: python tools/build.py
 필요: pip install markdown
